@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F1 Brake Cooling Project</title>
+  <meta name="description" content="F1-inspired project website for a Formula 1 brake cooling dissertation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <header class="site-header">
+    <a href="#home" class="brand">
+      <span class="brand-mark"></span>
+      <span class="brand-text">BrakeCooling<span>X</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav">
+      <a href="#overview">Overview</a>
+      <a href="#method">Method</a>
+      <a href="#designs">Designs</a>
+      <a href="#results">Results</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-copy fade-up">
+        <p class="eyebrow">Final Year Mechanical Engineering Project</p>
+        <h1>Design and Numerical Investigation of a <span>Formula&nbsp;1 Brake Cooling System</span></h1>
+        <p class="lead">
+          An F1-inspired research site presenting the problem, CFD approach, design comparison,
+          and key findings for a brake duct cooling study.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#results">View Results</a>
+          <a class="btn btn-secondary" href="#method">See Method</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-label">Study Focus</span>
+            <strong>Brake Duct CFD</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Comparison</span>
+            <strong>Design A vs B</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Output</span>
+            <strong>QR-ready Website</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual fade-up delay-1">
+        <div class="car-shell">
+          <div class="car-line top"></div>
+          <div class="car-line mid"></div>
+          <div class="wheel wheel-left"></div>
+          <div class="wheel wheel-right"></div>
+          <div class="brake-disc">
+            <div class="disc-ring"></div>
+            <div class="disc-core"></div>
+          </div>
+          <div class="air-stream stream-1"></div>
+          <div class="air-stream stream-2"></div>
+          <div class="air-stream stream-3"></div>
+        </div>
+        <div class="visual-tag">F1 AEROTHERMAL STUDY</div>
+      </div>
+    </section>
+
+    <section id="overview" class="section panel fade-up">
+      <div class="section-heading">
+        <p class="eyebrow">Project Overview</p>
+        <h2>The engineering problem</h2>
+      </div>
+      <div class="two-col">
+        <div>
+          <p>
+            Formula 1 brake systems operate under extreme thermal loads. Effective brake cooling is
+            critical because insufficient airflow can increase brake temperatures, affect consistency,
+            and reduce reliability.
+          </p>
+          <p>
+            This project evaluates how brake duct geometry influences airflow delivery to the brake
+            region and compares two design concepts under consistent CFD conditions.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Research Question</h3>
+            <p>How does brake duct geometry affect airflow behaviour and cooling potential around the brake disc?</p>
+          </article>
+          <article class="feature-card">
+            <h3>Scope</h3>
+            <p>Single-disc brake cooling comparison using CAD preparation, meshing, and CFD post-processing.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Outcome</h3>
+            <p>A cleaner evidence-based comparison suitable for poster presentation and viva discussion.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="method" class="section fade-up">
+      <div class="section-heading">
+        <p class="eyebrow">Method</p>
+        <h2>From concept to CFD analysis</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>01</span>
+          <div>
+            <h3>CAD preparation</h3>
+            <p>Create simplified brake disc and duct assemblies, remove unnecessary geometric detail, and prepare clean flow regions.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span>02</span>
+          <div>
+            <h3>Fluid domain setup</h3>
+            <p>Generate enclosure regions, identify rotating and stationary zones, and define clean interfaces and named selections.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span>03</span>
+          <div>
+            <h3>Meshing strategy</h3>
+            <p>Apply a consistent mesh approach, check mesh quality, and use the same standard for both designs to keep the comparison fair.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span>04</span>
+          <div>
+            <h3>Solver and results</h3>
+            <p>Run CFD, monitor convergence, and compare velocity, pressure behaviour, and airflow distribution near the brake region.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="designs" class="section panel fade-up">
+      <div class="section-heading">
+        <p class="eyebrow">Design Comparison</p>
+        <h2>Two duct concepts, one fair test</h2>
+      </div>
+      <div class="design-grid">
+        <article class="design-card">
+          <div class="design-topline">Baseline</div>
+          <h3>Design A</h3>
+          <p>A simpler duct path used as the reference case for airflow delivery and pressure behaviour.</p>
+          <ul>
+            <li>Cleaner baseline geometry</li>
+            <li>Useful for benchmarking</li>
+            <li>Establishes the reference flow pattern</li>
+          </ul>
+        </article>
+        <article class="design-card highlight">
+          <div class="design-topline">Improved Concept</div>
+          <h3>Design B</h3>
+          <p>A reshaped duct intended to direct airflow more effectively toward the disc cooling region.</p>
+          <ul>
+            <li>More purposeful flow guidance</li>
+            <li>Better potential airflow targeting</li>
+            <li>Designed for stronger cooling delivery</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="results" class="section fade-up">
+      <div class="section-heading">
+        <p class="eyebrow">Results</p>
+        <h2>Presentation-ready result areas</h2>
+        <p class="section-subtext">Replace these cards with your own CFD screenshots, contour plots, and result summaries.</p>
+      </div>
+      <div class="results-grid">
+        <article class="result-card result-visual">
+          <div class="placeholder-visual">
+            <span>Insert Velocity Contour</span>
+          </div>
+          <h3>Velocity field</h3>
+          <p>Use this space for a Fluent velocity contour showing airflow direction and magnitude around the disc and duct outlet.</p>
+        </article>
+        <article class="result-card result-visual">
+          <div class="placeholder-visual alt">
+            <span>Insert Pressure Contour</span>
+          </div>
+          <h3>Pressure behaviour</h3>
+          <p>Summarise pressure losses and explain whether the design delivers airflow efficiently or restricts it.</p>
+        </article>
+        <article class="result-card">
+          <h3>Key discussion points</h3>
+          <p>Use short, strong findings here. Example:</p>
+          <ul>
+            <li>Which design produced better airflow targeting</li>
+            <li>Whether pressure drop stayed acceptable</li>
+            <li>How the results support your design conclusion</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section fade-up">
+      <div class="cta-panel">
+        <div>
+          <p class="eyebrow">Poster QR Code Section</p>
+          <h2>Built to support your presentation</h2>
+          <p>
+            This layout is ideal for a poster QR code. Visitors can scan, read the project quickly,
+            and explore the method and results in a cleaner format than a printed poster alone.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="#contact">Use This Site</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer fade-up">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Mohammed Sami Jaitapkar</h2>
+      <p>Mechanical Engineering Project Website Template</p>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:your-email@example.com">your-email@example.com</a>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
